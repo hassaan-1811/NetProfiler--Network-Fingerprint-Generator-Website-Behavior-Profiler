@@ -1,0 +1,17 @@
+# requirements.txt
+# =================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# NOTE: On Linux you also need libpcap-dev:
+#   sudo apt-get install libpcap-dev   (Debian/Ubuntu)
+#   sudo yum install libpcap-devel     (RHEL/CentOS)
+#
+# Scapy requires root/administrator privileges to open raw sockets.
+# Run the app with:  sudo python app.py
+
+flask>=3.0.0           # Web framework — REST API endpoints
+flask-cors>=4.0.0      # Cross-Origin Resource Sharing headers for AJAX calls
+scapy>=2.5.0           # Packet capture and pcap parsing
+requests>=2.31.0       # HTTP client used by capture.py to visit the target URL
+urllib3>=2.0.0         # Used internally by requests; pin >= 2.x for TLS fixes
